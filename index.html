@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Wild Wind Farm | Natural Goat Milk Products</title>
+        <meta
+            name="description"
+            content="Local, rustic, and natural goat milk soap and lotion straight from Wild Wind Farm in Northwood, NH."
+        />
+
+        <!-- Google Fonts for a Rustic & Professional Aesthetic -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Source+Sans+Pro:wght@300;400;600&display=swap"
+            rel="stylesheet"
+        />
+
+        <style>
+            /* --- CSS VARIABLES & RESET --- */
+            :root {
+                --bg-color: #ffffff;
+                --text-color: #000000;
+                --accent-color: #f7f7f7;
+                --border-color: #e0e0e0;
+                --font-heading: "Playfair Display", serif;
+                --font-body: "Source Sans Pro", sans-serif;
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: var(--font-body);
+                background-color: var(--bg-color);
+                color: var(--text-color);
+                line-height: 1.6;
+                text-align: center;
+            }
+
+            h1,
+            h2,
+            h3 {
+                font-family: var(--font-heading);
+                font-weight: 600;
+                margin-bottom: 1rem;
+            }
+
+            p {
+                margin-bottom: 1rem;
+                color: #333333;
+                font-size: 1.1rem;
+            }
+
+            a {
+                color: var(--text-color);
+                text-decoration: underline;
+                text-underline-offset: 4px;
+            }
+
+            a:hover {
+                color: #555555;
+            }
+
+            /* --- LAYOUT & SECTIONS --- */
+            .container {
+                max-width: 1000px;
+                margin: 0 auto;
+                padding: 4rem 2rem;
+            }
+
+            section {
+                border-bottom: 1px solid var(--border-color);
+            }
+
+            section:last-child {
+                border-bottom: none;
+            }
+
+            .bg-accent {
+                background-color: var(--accent-color);
+            }
+
+            /* --- HEADER & LOGO --- */
+            header {
+                padding: 3rem 2rem;
+                border-bottom: 1px solid var(--border-color);
+            }
+
+            .logo-container {
+                max-width: 300px;
+                margin: 0 auto 2rem auto;
+            }
+
+            .logo-container img {
+                width: 100%;
+                height: auto;
+            }
+
+            /* --- HERO SECTION --- */
+            .hero-img {
+                width: 100%;
+                max-height: 500px;
+                object-fit: cover;
+                margin-bottom: 2rem;
+            }
+
+            .hero-text {
+                max-width: 700px;
+                margin: 0 auto;
+            }
+
+            /* --- ABOUT & PRODUCTS --- */
+            .grid-2 {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 3rem;
+                align-items: center;
+                text-align: left;
+            }
+
+            .grid-2 img {
+                width: 100%;
+                height: auto;
+                object-fit: cover;
+                border-radius: 2px;
+            }
+
+            @media (max-width: 768px) {
+                .grid-2 {
+                    grid-template-columns: 1fr;
+                    text-align: center;
+                }
+            }
+
+            /* --- SOCIAL FEED --- */
+            .social-feed {
+                display: flex;
+                justify-content: center;
+                margin-top: 2rem;
+            }
+
+            /* --- CONTACT & MAP --- */
+            .contact-info {
+                font-size: 1.2rem;
+                margin-bottom: 3rem;
+            }
+
+            .contact-info p {
+                margin-bottom: 0.5rem;
+            }
+
+            .map-container {
+                width: 100%;
+                height: 400px;
+                background-color: var(--border-color);
+            }
+
+            .map-container iframe {
+                width: 100%;
+                height: 100%;
+                border: 0;
+            }
+
+            /* --- FOOTER --- */
+            footer {
+                padding: 2rem;
+                background-color: var(--text-color);
+                color: var(--bg-color);
+                font-size: 0.9rem;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Header & Logo -->
+        <header>
+            <div class="logo-container">
+                <img
+                    src="assets/wwf-logo-black.svg"
+                    alt="Wild Wind Farm Logo"
+                />
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="hero" class="bg-accent">
+            <div class="container">
+                <img
+                    src="assets/goat-pen-wide.jpg"
+                    alt="Wild Wind Farm Goat Pen"
+                    class="hero-img"
+                />
+                <div class="hero-text">
+                    <h1>Welcome to Wild Wind Farm</h1>
+                    <p>
+                        Experience the pure, natural difference of products made
+                        directly on our farm. We specialize in small-batch goat
+                        milk soap and lotion, crafted with care using milk right
+                        from our own herd.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location Section -->
+        <section id="contact">
+            <div class="container">
+                <h2>Find Us in Northwood</h2>
+                <div class="contact-info">
+                    <p><strong>Owner:</strong> Melissa deRochemont</p>
+                    <p>
+                        <strong>Address:</strong> 231 Blakes Hill Rd, Northwood,
+                        NH, 03261
+                    </p>
+                    <p>
+                        <strong>Phone:</strong>
+                        <a href="tel:6039691461">(603) 969-1461</a>
+                    </p>
+                    <p>
+                        <strong>Email:</strong>
+                        <a href="mailto:wildwindfarm4@gmail.com"
+                            >wildwindfarm4@gmail.com</a
+                        >
+                    </p>
+                </div>
+
+                <div class="map-container">
+                    <!-- Google Maps Embed -->
+                    <iframe
+                        src="https://maps.google.com/maps?q=231%20Blakes%20Hill%20Rd,%20Northwood,%20NH,%2003261&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products / About Section -->
+        <section id="products">
+            <div class="container grid-2">
+                <div>
+                    <h2>Pure & Natural Products</h2>
+                    <p>
+                        Our goat milk products are created to nourish and
+                        protect. Made with minimal, high-quality ingredients,
+                        they provide a rustic, authentic skincare experience
+                        that respects nature and honors traditional farming
+                        methods.
+                    </p>
+                    <p>
+                        Visit our farmstand to explore our range of soothing
+                        soaps and rich lotions, perfect for everyday use or as a
+                        thoughtful local gift.
+                    </p>
+                </div>
+                <img
+                    src="assets/farmstand-interior.jpg"
+                    alt="Wild Wind Farmstand Interior"
+                />
+            </div>
+        </section>
+
+        <!-- The Maker / Goats Section -->
+        <section id="about" class="bg-accent">
+            <div class="container grid-2">
+                <img src="assets/melissa-with-goats.jpg" alt="Melissa with Goats" />
+                <div>
+                    <h2>From Our Goats to Your Skin</h2>
+                    <p>
+                        Owned and operated by Melissa deRochemont, Wild Wind
+                        Farm is a labor of love. Every product we make starts
+                        right here in the pasture. We believe that knowing where
+                        your products come from makes all the difference.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Feed Section -->
+        <section id="social">
+            <div class="container">
+                <h2>Follow Our Journey</h2>
+                <p>
+                    Keep up with the herd and see our latest product batches on
+                    Facebook.
+                </p>
+                <div class="social-feed">
+                    <!-- Facebook Feed Embed -->
+                    <iframe
+                        src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fwildwindfarm4&tabs=timeline&width=340&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
+                        width="340"
+                        height="500"
+                        style="border: none; overflow: hidden"
+                        scrolling="no"
+                        frameborder="0"
+                        allowfullscreen="true"
+                        allow="
+                            autoplay;
+                            clipboard-write;
+                            encrypted-media;
+                            picture-in-picture;
+                            web-share;
+                        "
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Wild Wind Farm. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
